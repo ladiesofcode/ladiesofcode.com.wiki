@@ -1,6 +1,6 @@
 Welcome to the ladiesofcode.com wiki!
 
-[https://www.ladiesofcode.com/](Ladies of Code) is an international community of women developers (You might have known us in our previous incarnation Ladies Who Code). In 2016, We've transformed and will now offer our members more events, scholarships and opportunities than ever before. 
+[Ladies of Code ](https://www.ladiesofcode.com/) is an international community of women developers (You might have known us in our previous incarnation Ladies Who Code). In 2016, We've transformed and will now offer our members more events, scholarships and opportunities than ever before. 
 
 Ladies of Code is a community of volunteers who are passionate about technology. There are four active chapters in London, Paris, Manchester and Bath. 
 

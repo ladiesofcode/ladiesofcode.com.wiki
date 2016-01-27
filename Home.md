@@ -12,7 +12,7 @@ Angie oversees international operations and partnerships, assists in the foundat
 
 **Ladies of Code London** (founded May 2011) 
 
-Ladies of Code London is led by Vedika Dalmia, Ines Teles and Rabea Glassiner. They organise monthly meetups which include a speaker series, workshops and hack evenings. They also collaborate with kindred organisations to produce open source hackathons. [Join their chapter ](http://www.meetup.com/Ladies-of-Code-UK/) or email them london@ladiesofcode.com for more information. 
+Ladies of Code London is led by Ines Teles and Rabea Glassiner. They organise monthly meetups which include a speaker series, workshops and hack evenings. They also collaborate with kindred organisations to produce open source hackathons. [Join their chapter ](http://www.meetup.com/Ladies-of-Code-UK/) or email them london@ladiesofcode.com for more information. 
 
 **Ladies of Code Manchester** (founded October 2011) 
 
